@@ -1,4 +1,4 @@
-# ASE ASSIGNMENT5                                                                   
+# ASE ASSIGNMENT7                                                                   
 SOWJANYA POLEPALLY
 
 CLASS ID: 73
@@ -50,6 +50,8 @@ _GOOGLE KNOWLWDGE SERVICE API PAGE_
 _SPEECH TO TEXT API PAGE_
 
 ![](https://github.com/Sansowj24/ASE-assignment7/blob/master/documentation/s2tpwf.PNG)
+
+### FOLLOWING ARE THE SCREENSHOTS OF THE PAGES IN THE APPLICATION BOTH ANDROID AND WEB
 
 **SCREENSHOTS OF WEB IONIC APPLICATION**
 
